@@ -14,14 +14,13 @@ Mit dem Baustein _Ja-Nein-Formel_ wird das Ergebnis einer Formel als Kästchen m
 
 Allgemeine Einstellungen wie Sichtbarkeit und Berechtigungen werden unter [Allgemeine Baustein-Einstellungen](/docs/bricks/common-settings) beschrieben.
 
-1. **Formel** — Der Ausdruck, der ausgewertet wird. Muss einen Wahrheitswert (wahr/falsch) ergeben.
+1. **Ausdruck** — Der Ausdruck, der ausgewertet wird. Muss einen Wahrheitswert (wahr/falsch) ergeben.
 
 ## Funktionsweise
 
 - Wird ein einzelner _Schalter_-Baustein referenziert, funktioniert die Formel direkt.
 - Werden Werte kombiniert, müssen diese mit Vergleichsoperatoren (`==`, `!=`, `<`, `>`, `<=`, `>=`) zu einem Wahrheitswert kombiniert werden.
 - Mehrere Bedingungen können mit `&&` (und) sowie `||` (oder) verknüpft werden.
-- Eine `ifElse`-Bedingung ist nicht notwendig — es reicht, die Bedingung direkt zu formulieren. Wird die Bedingung nicht erfüllt, ist der Wert automatisch „Nein".
 
 ## Hinweise
 

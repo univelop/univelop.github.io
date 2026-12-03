@@ -1,6 +1,6 @@
 ---
 layout: title
-title: ChatGPT
+title: KI Spracherkennung
 parent: Erweiterte Bausteine
 grand_parent: Bausteine
 nav_order: 32
@@ -8,45 +8,50 @@ redirect_from:
     - /docs/record-spec-settings/grand-child-expanded/chatgpt.html
 ---
 
-{: .hint }
-Der ChatGPT-Baustein befindet sich in der Beta-Phase und ist nur auf Anfrage nutzbar. Bei Interesse bitte unter support@univelop.de melden.
-
-Mit dem Baustein _ChatGPT_ kann ein Datensatz anhand einer Text- oder Spracheingabe automatisch ausgefüllt werden. Der Baustein nutzt im Kern OpenAI, um aus einer natürlichen Eingabe die passenden Felder im aktuellen Datensatz zu befüllen.
+Mit dem Baustein _KI Spracherkennung_ kann ein Datensatz anhand einer Sprach- oder Texteingabe automatisch ausgefüllt werden. Die KI ordnet die Inhalte der Eingabe den passenden Bausteinen im aktuellen Datensatz zu und trägt sie dort ein.
+Der Baustein kann nur in Arbeitsbereichen hinzugefügt werden, in denen die KI-Features aktiviert sind. (Melde dich bei [support@univelop.de](mailto:support@univelop.de), um diese aktivieren zu lassen.)
 
 ## Einstellungen
 
 Allgemeine Einstellungen wie Sichtbarkeit und Berechtigungen werden unter [Allgemeine Baustein-Einstellungen](/docs/bricks/common-settings) beschrieben.
 
-Der Baustein hat keine zusätzlichen bausteinspezifischen Einstellungen. Die Konfiguration erfolgt über die _Tooltips_ der einzelnen Bausteine im Datensatz (siehe Einrichtung).
+1. <span style="color:#0b5394">**Integration**</span>  
+   Wähle hier unter _API-Anbindung_ eine **OpenAI-Integration** aus, die du in den Arbeitsbereich-Einstellungen unter _Integrationen_ erstellen und konfigurieren kannst. Auswählbar sind nur erfolgreich getestete OpenAI-Integrationen, sowohl eigene als auch die von Univelop verwaltete Integration („Univelop OpenAI“). Über die Integration wird festgelegt, welches KI-Modell die Eingabe verarbeitet.  
+   Ist keine Integration ausgewählt, zeigt der Baustein im Datensatz nur den Hinweis „Bitte setze alle Einstellungen.“ an.
 
-## Voraussetzungen
-
-Der Baustein ist erst nach erfolgreicher Aktivierung der ChatGPT-Anbindung in den [Arbeitsbereich-Einstellungen](/docs/workspace-settings/chatgpt) nutzbar.
+Welche Bausteine die KI ausfüllt, wird über die Tooltips bzw. KI-Beschreibungen der einzelnen Bausteine im Datensatz gesteuert (siehe Einrichtung).
 
 ## Einrichtung
 
-ChatGPT erhält nicht alle Bausteine eines Datensatzes, sondern nur diejenigen, die für den aktuellen Benutzer sichtbar sind **und** ein Tooltip haben. Das Tooltip dient als Beschreibung für ChatGPT, um die einzelnen Bausteine korrekt zuzuordnen.
+Die KI berücksichtigt nur Bausteine, die einen **Tooltip** oder eine **KI-Beschreibung** haben. Ist beides gesetzt, wird die KI-Beschreibung verwendet. Der Text dient der KI als Erklärung, was in den jeweiligen Baustein eingetragen werden soll.
 
-Damit der Baustein funktioniert, müssen alle Bausteine, die von ChatGPT ausgefüllt werden sollen, mit einem aussagekräftigen Tooltip versehen werden. Darin sollte kurz und klar beschrieben werden, was eingetragen werden soll. Beispiele:
+Darin sollte kurz und klar beschrieben werden, was eingetragen werden soll. Beispiele:
 
-- Bei einem _Datensatz_-Baustein für Artikel kann im Tooltip erklärt werden, welchem Muster die Artikelnummer folgt.
-- Bei zwei ähnlich benannten Bausteinen sollten die Tooltips deutlich unterscheidbar formuliert sein.
+- Bei einem _Datensatz_-Baustein für Artikel kann erklärt werden, welchem Muster die Artikelnummer folgt.
+- Bei zwei ähnlich benannten Bausteinen sollten die Texte deutlich unterscheidbar formuliert sein.
 
 ### Unterstützte Bausteine
 
-Folgende Bausteine können von ChatGPT ausgefüllt werden:
+Folgende Bausteine können von der KI ausgefüllt werden:
 
 - Textfeld, Nummer, Schalter, Datum
 - Zeitspanne, Timer
-- Dropdown, Mehrfachauswahl
+- Drop-Down, Mehrfach-Auswahl, Segment Auswahl
 - Adresse, Abmessungen
 - Benutzer, Telefon, E-Mail
-- Datensatz, Datensätze, Datensatz Liste
-- Datensatz sperren, Status
+- Datensatz, Datensätze, Datensatz-Liste (inklusive der passenden Bausteine in der Unterliste)
+- Datensatz sperren, Status, Fortschritt
+
+Nicht unterstützt werden u. a. _Dynamische Datensatz-Auswahl_, _Eingebetteter Datensatz_ und _Geo-Location_.
 
 ## Funktionsweise
 
-Der Benutzer tippt einen Text ins Textfeld oder nutzt den Mikrofon-Button für eine Spracheingabe. Die Eingabe sollte möglichst klar beschreiben, was im Datensatz eingetragen werden soll. Die Eingabe kann in Stichpunkten oder ganzen Sätzen erfolgen.
+Im Datensatz besteht der Baustein aus einem Textfeld mit einem Mikrofon- und einem Senden-Button.
+
+1. Der Benutzer spricht über den Mikrofon-Button oder tippt einen Text ein. Die Spracheingabe wird von einer KI in Text umgewandelt und an das Textfeld angehängt. Der Text kann vor dem Senden noch bearbeitet werden.
+2. Beim Senden erhält die KI die Eingabe, den aktuellen Datensatz, die Tooltips bzw. KI-Beschreibungen der Bausteine sowie bis zu 10 weitere Datensätze der Liste als Beispiele.
+3. Die Antwort der KI wird ohne Rückfrage in die Bausteine übernommen und der Datensatz wird gespeichert. Bereits ausgefüllte Felder können dabei überschrieben werden. Befüllt werden nur Bausteine, die der Benutzer bearbeiten darf.
+4. Anschließend bewertet der Benutzer das Ergebnis mit Daumen hoch oder runter. Bis zur Bewertung ist der Baustein gesperrt, auch nach einem Neuladen.
 
 **Tipps für gute Eingaben:**
 - Nummern oder IDs verwenden statt Umschreibungen (z. B. `13/BE128431-01` statt „Ein roter Eimer mit 5l").
@@ -69,9 +74,14 @@ Mögliche Eingaben:
 
 ## Hinweise
 
-- Pro Abfrage werden je nach Datensatzgröße zwischen 1.000 und 25.000 Input-Tokens und 200 bis 3.000 Output-Tokens verbraucht.
-- Die KI-Beschreibung (_Tooltip_) jedes Bausteins ist entscheidend für die Qualität der Ergebnisse.
+- Der Baustein speichert keinen eigenen Wert. Die Eingabe dient nur zum Ausfüllen der anderen Bausteine.
+- Die Sprache der Spracheingabe wird automatisch erkannt; eine Sprachauswahl gibt es nicht.
+- Jede Anfrage an die KI verbraucht KI-Credits. Die Umwandlung der Sprache in Text verbraucht keine Credits.
+- Der Baustein ist in geteilten Listen nicht verfügbar.
+- Die Tooltips bzw. KI-Beschreibungen der Bausteine sind entscheidend für die Qualität der Ergebnisse.
 
 ## Verwandte Bausteine
 
-- [Bild-Erkennung](/docs/bricks/advanced/gpt-image-scanner) — Für die Befüllung eines Datensatzes aus einem Bild
+- [KI Bilderkennung](/docs/bricks/advanced/gpt-image-scanner) — Für die Befüllung eines Datensatzes aus einem Bild
+- [Frag KI](/docs/workflows/advanced/ask-ai) — Workflow-Schritt für einzelne KI-Anfragen
+- [AI Agent (Komponente)](/docs/tiles/ai-agent-tile) — Für einen KI-Assistenten mit Zugriff auf Tools
