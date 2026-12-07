@@ -15,8 +15,8 @@ Mit dem Baustein _Datums-Formel_ wird anhand einer Formel ein berechnetes Datum 
 Allgemeine Einstellungen wie Sichtbarkeit und Berechtigungen werden unter [Allgemeine Baustein-Einstellungen](/docs/bricks/common-settings) beschrieben.
 
 1. **Formel** — Der Ausdruck, der ausgewertet wird. Kann auf _Datum_-Bausteine und Datumsformeln zugreifen.
-2. **Inklusive Uhrzeit** — Zeigt zusätzlich zum Datum die Uhrzeit an.
-3. **Wochentag anzeigen** — Zeigt die textuelle Bezeichnung des Wochentags an.
+2. **Inklusive Uhrzeit** — Zeigt zusätzlich die Uhrzeit hinter dem Datum an, z. B. _01.01.2001 00:00_.
+3. **Wochentag anzeigen** — Zeigt die Abkürzung des Wochentags vor dem Datum an, z. B. _Mo, 01.01.2001_.
 
 ## Hinweise
 

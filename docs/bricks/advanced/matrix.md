@@ -8,7 +8,7 @@ redirect_from:
     - /docs/record-spec-settings/grand-child-expanded/matrix.html
 ---
 
-Mit dem Baustein _Matrix_ werden Buchungen bearbeitet, die sich auf zwei Listen beziehen. Diese zwei Listen bilden die Zeilen und Spalten der Matrix. Die Buchungen sind Einträge, die jeweils mit einer Zeile und einer Spalte verknüpft sind. Der Baustein eignet sich z. B. für Lizenzmanagement (Kunden × Produkte), Berechtigungsmatrizen oder Schichtpläne.
+Mit dem Baustein _Matrix_ werden Buchungen bearbeitet, die sich auf zwei Listen beziehen. Diese zwei Listen bilden die Zeilen und Spalten der Matrix. Die Buchungen sind Einträge, die jeweils mit einer Zeile und einer Spalte verknüpft sind.
 
 ## Einstellungen
 
