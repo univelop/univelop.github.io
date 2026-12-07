@@ -14,7 +14,7 @@ Mit dem Schritt _Rufe E-Mails ab_ werden E-Mails aus einem Postfach abgerufen. P
 
 ## Einstellungen
 
-1. **Integration** — Die E-Mail-Integration (z. B. Microsoft).
+1. **Integration** — Die E-Mail-Integration (z. B. Microsoft), die unter [Integrationen](/docs/workspace-settings/integrations) eingerichtet ist.
 2. **Empfänger-E-Mail** — Die E-Mail-Adresse des abzurufenden Postfachs.
 3. **Von Zeitpunkt** — _Optional._ Nur E-Mails nach diesem Datum.
 4. **Bis Zeitpunkt** — _Optional._ Nur E-Mails vor diesem Datum.
