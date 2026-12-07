@@ -25,9 +25,6 @@ Das Kosten-Center kann von Besitzern und Admins des Arbeitsbereichs geöffnet we
 
 Als Zahlungskonto-Admins können nur Admins und Besitzer des aktuellen Arbeitsbereichs hinzugefügt werden. Der Besitzer-Status kann nur an einen bestehenden Zahlungskonto-Admin übertragen werden; der bisherige Besitzer wird dabei automatisch Admin.
 
-{: .hint }
-Zum Löschen eines Zahlungskontos muss der Univelop-Support kontaktiert werden.
-
 ## Zahlungskonto erstellen oder verknüpfen
 
 Ist der Arbeitsbereich noch mit keinem Zahlungskonto verbunden, kann ein neues **Zahlungskonto erstellt** oder ein **vorhandenes Zahlungskonto verknüpft** werden. Beim Erstellen werden die Organisationsdaten erfasst, die gewünschten Lizenzen gebucht und die Zahlungsart gewählt — direkt online oder per Rechnung.

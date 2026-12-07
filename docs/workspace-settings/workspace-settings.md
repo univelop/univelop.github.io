@@ -36,4 +36,3 @@ Die Einstellungen sind in der Seitenleiste in folgender Reihenfolge angeordnet:
 | [Mehrsprachigkeit](/docs/workspace-settings/multi-language) | Arbeitsbereich in mehreren Sprachen nutzen |
 | [E-Mail-Versand](/docs/workspace-settings/mailing) | E-Mail-Integrationen einrichten |
 | [ChatGPT](/docs/workspace-settings/chatgpt) | OpenAI-Integration einrichten |
-| [Tastenkürzel](/docs/workspace-settings/shortcuts) | Übersicht der Tastenkürzel |
