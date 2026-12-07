@@ -4,7 +4,7 @@ nav_order: 3
 layout: title
 ---
 
-In Univelop werden Daten in Datensätzen gespeichert, die in einer zugehörigen Liste (Kachel) organisiert sind. Dieser Aufbau lässt sich mit einer Tabelle in Excel oder SQL vergleichen: Eine Liste entspricht einer Tabelle, ein Datensatz einer Zeile.
+In Univelop werden Daten in Datensätzen gespeichert, die in einer zugehörigen Liste (Komponente) organisiert sind. Dieser Aufbau lässt sich mit einer Tabelle in Excel oder SQL vergleichen: Eine Liste entspricht einer Tabelle, ein Datensatz einer Zeile.
 
 Datensätze bestehen aus Bausteinen, die den Spalten einer Tabelle entsprechen. Es gibt Bausteine für Text, Datum, Bilder, Dateien und viele weitere Datentypen. Bausteine können per Drag-and-Drop hinzugefügt, umgeordnet und entfernt werden — ohne Einschränkungen in Reihenfolge oder Anzahl.
 

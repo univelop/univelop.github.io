@@ -10,11 +10,11 @@ Univelop basiert auf einigen grundlegenden Konzepten, die sich gegenseitig ergä
 
 ## Arbeitsbereich
 
-Ein Arbeitsbereich entspricht einer Umgebung oder einem Mandanten, in dem sich alle Kacheln und Datensätze befinden. In der Regel hat ein Unternehmen einen Arbeitsbereich. Für verschiedene Standorte oder Abteilungen können auch separate Arbeitsbereiche erstellt werden, zwischen denen Stammdaten geteilt werden können.
+Ein Arbeitsbereich entspricht einer Umgebung oder einem Mandanten, in dem sich alle Komponenten und Datensätze befinden. In der Regel hat ein Unternehmen einen Arbeitsbereich. Für verschiedene Standorte oder Abteilungen können auch separate Arbeitsbereiche erstellt werden, zwischen denen Stammdaten geteilt werden können.
 
-## Kachel
+## Komponente
 
-Eine Kachel ist vergleichbar mit einer App auf dem Smartphone. Die wichtigste Kachel ist die [Einfache Liste](/docs/tiles/basic-tile) — sie ermöglicht das Speichern strukturierter Daten, ähnlich einem Tabellenblatt in Excel oder einer Tabelle in einer Datenbank. Weitere Kacheln wie der [Ordner](/docs/tiles/folder-tile), das [Kanban Board](/docs/tiles/kanban-board-tile) oder die [Seite](/docs/tiles/page-tile) ermöglichen die individuelle Gestaltung des Arbeitsbereichs.
+Eine [Komponente](/docs/tiles/tiles) ist vergleichbar mit einer App auf dem Smartphone. Die wichtigste Komponente ist die [Einfache Liste](/docs/tiles/basic-tile) — sie ermöglicht das Speichern strukturierter Daten, ähnlich einem Tabellenblatt in Excel oder einer Tabelle in einer Datenbank. Weitere Komponenten wie der [Ordner](/docs/tiles/folder-tile), das [Kanban Board](/docs/tiles/kanban-board-tile) oder die [Seite](/docs/tiles/page-tile) ermöglichen die individuelle Gestaltung des Arbeitsbereichs.
 
 ## Datensatz
 
