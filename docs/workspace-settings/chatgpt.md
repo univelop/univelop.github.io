@@ -10,7 +10,7 @@ redirect_from:
 Über eine Integration vom Typ **OpenAI** können KI-Funktionen in Univelop genutzt werden — zum Beispiel über die Bausteine [KI Spracherkennung](/docs/bricks/advanced/gpt) und [KI Bilderkennung](/docs/bricks/advanced/gpt-image-scanner), die Workflow-Schritte [Frag ChatGPT](/docs/workflows/advanced/ask-ai) und [AI Agent](/docs/workflows/advanced/ai-agent) oder die Komponente [AI Agent](/docs/tiles/ai-agent-tile). Die Anbindung wird nicht über einen eigenen Einstellungspunkt eingerichtet, sondern unter [Integrationen](/docs/workspace-settings/integrations).
 
 {: .warning }
-Die meisten KI-Funktionen befinden sich in der Beta-Phase und werden nur auf Anfrage freigeschaltet. Bei Interesse gerne bei uns unter support@univelop.de melden!
+Die KI-Funktionen werden nur auf Anfrage für einen Arbeitsbereich freigeschaltet. Bei Interesse gerne bei uns unter support@univelop.de melden!
 
 ## Varianten
 

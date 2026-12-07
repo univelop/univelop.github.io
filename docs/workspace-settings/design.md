@@ -9,7 +9,7 @@ Unter **Design** wird das visuelle Erscheinungsbild des Arbeitsbereichs angepass
 
 ## Bilder
 
-1. **Banner** — das Bild, das über den Kacheln auf dem Homescreen angezeigt wird
+1. **Banner** — das Bild, das über den Komponenten auf dem Homescreen angezeigt wird
 2. **Firmenlogo** — wird oben links im Homescreen über dem Banner dargestellt
 3. **Hintergrund Anmeldefenster** — das Hintergrundbild der Anmeldeseite im Portal-Modus
 
@@ -17,6 +17,10 @@ Unter **Design** wird das visuelle Erscheinungsbild des Arbeitsbereichs angepass
 
 1. **Primärfarbe** — die Hauptfarbe des Arbeitsbereichs, die für Buttons, Links und hervorgehobene Elemente verwendet wird
 2. **Sekundärfarbe** — ergänzende Farbe für Akzente
-3. **Kachelfarben** — bis zu sechs weitere Farben, die für die Einfärbung einzelner Kacheln genutzt werden können
+3. **Kachelfarben** — bis zu sechs weitere Farben, die für die Einfärbung einzelner Komponenten genutzt werden können
 
 Die Farben können über eine Farbskala oder durch direkte Eingabe eines HEX-Werts festgelegt werden.
+
+## Theme
+
+1. **Darstellung** — legt fest, ob der Arbeitsbereich im **hellen** oder **dunklen** Design angezeigt wird. Bei **Automatisch** richtet sich die Darstellung nach der Einstellung des Geräts.

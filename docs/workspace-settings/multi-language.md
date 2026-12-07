@@ -7,7 +7,7 @@ redirect_from:
     - /docs/multi-language.html
 ---
 
-Die Mehrsprachigkeit ermöglicht den internationalen Einsatz von Univelop. Damit kann ein Arbeitsbereich mit identischem Aufbau in verschiedenen Sprachen genutzt werden. Aktuell unterstützt Univelop die Sprachen **Deutsch** und **Englisch**.
+Die Mehrsprachigkeit ermöglicht den internationalen Einsatz von Univelop. Damit kann ein Arbeitsbereich mit identischem Aufbau in verschiedenen Sprachen genutzt werden. Aktuell unterstützt Univelop die Sprachen **Deutsch** und **Englisch**. Welche Sprachen ein Arbeitsbereich unterstützt, wird in den Arbeitsbereich-Einstellungen unter [Allgemein](/docs/workspace-settings/general) festgelegt.
 
 Die Anzeigesprache kann im Menü auf der Startseite zwischen `de` und `en` gewechselt werden.
 
@@ -30,11 +30,11 @@ In den Einstellungen des Arbeitsbereichs kann der Name direkt für alle unterst�
 
 ### Bausteine
 
-Im Eintrags-Designmodus wird jeder Baustein einzeln ausgewählt und alle Textfelder mit Sprachsymbol übersetzt. Dazu gehören auch Optionen wie Statuswerte, Dropdown-Einträge und Tooltips.
+Im [Komponenten-Designmodus](/docs/designmode/component) wird jeder Baustein einzeln ausgewählt und alle Textfelder mit Sprachsymbol übersetzt. Dazu gehören auch Optionen wie Statuswerte, Dropdown-Einträge und Tooltips.
 
-### Kacheln
+### Komponenten
 
-Im Arbeitsbereich-Designmodus wird jede Kachel ausgewählt und alle Felder mit Sprachsymbol angepasst — insbesondere der Kachelname.
+Im Arbeitsbereich-Designmodus wird jede Komponente ausgewählt und alle Felder mit Sprachsymbol angepasst — insbesondere der Name der Komponente.
 
 ### Workflows
 

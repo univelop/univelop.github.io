@@ -7,14 +7,14 @@ redirect_from:
     - /docs/global-settings-and-functions.html
 ---
 
-Univelop kann Benutzer über Änderungen an Datensätzen benachrichtigen. Benachrichtigungen werden als rot eingekreiste Zahl auf der Kachel angezeigt. Innerhalb der Kachel sind geänderte Datensätze mit einem roten Punkt markiert.
+Univelop kann Benutzer über Änderungen an Datensätzen benachrichtigen. Benachrichtigungen werden als rot eingekreiste Zahl auf der Komponente angezeigt. Innerhalb der Komponente sind geänderte Datensätze mit einem roten Punkt markiert.
 
 ## Aktivierung
 
 Benachrichtigungen können auf drei Ebenen aktiviert werden:
 
-1. **Kacheleinstellungen** — Admins können Benachrichtigungen für eine Kachel für alle Nutzer aktivieren
-2. **Glockensymbol** — einzelne Nutzer können Benachrichtigungen pro Kachel für sich aktivieren oder deaktivieren
+1. **Einstellungen der Komponente** — Admins können Benachrichtigungen für eine Komponente für alle Nutzer aktivieren
+2. **Glockensymbol** — einzelne Nutzer können Benachrichtigungen pro Komponente für sich aktivieren oder deaktivieren
 3. **Drei-Punkte-Menü in der Liste** — Benachrichtigungen für Änderungen innerhalb der Listenansicht aktivieren oder deaktivieren
 
 ## Push-Benachrichtigungen
