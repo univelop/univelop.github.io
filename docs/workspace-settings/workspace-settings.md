@@ -15,7 +15,7 @@ Die Einstellungen sind in der Seitenleiste in folgender Reihenfolge angeordnet:
 | Einstellung | Beschreibung |
 |---|---|
 | [Allgemein](/docs/workspace-settings/general) | Name, Zeitzone, Art des Arbeitsbereichs, Sprachen, Export und Löschen |
-| [Design](/docs/workspace-settings/design) | Banner, Logo, Farbschema |
+| [Design](/docs/workspace-settings/design) | Banner, Logo, Farben, Darstellung (Hell/Dunkel) |
 | [Mitglieder](/docs/member-management/member-management) | Mitglieder einladen und verwalten |
 | [Rollen](/docs/member-management/roles-rights) | Rollen und Rechte definieren |
 | [API-Schlüssel](/docs/workspace-settings/api-keys) | Schlüssel für die REST-API |
