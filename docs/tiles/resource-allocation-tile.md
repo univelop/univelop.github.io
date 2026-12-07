@@ -1,8 +1,8 @@
 ---
 layout: title
 title: Ressourcen-Zuweisung
-nav_order: 14
-parent: Kacheln
+nav_order: 15
+parent: Komponenten
 nav_exclude: true
 ---
 
