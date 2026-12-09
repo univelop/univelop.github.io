@@ -10,7 +10,7 @@ redirect_from:
     - /docs/workflows/grand-childs-bricks/send-mail.html
 ---
 
-Mit dem Schritt _Sende E-Mail_ wird eine individuelle E-Mail an einen oder mehrere Empfänger versendet. Der Versand erfolgt über eine in den Arbeitsbereich-Einstellungen konfigurierte E-Mail-Integration.
+Mit dem Schritt _Sende E-Mail_ wird eine individuelle E-Mail an einen oder mehrere Empfänger versendet. Der Versand erfolgt über eine in den Arbeitsbereich-Einstellungen unter [Integrationen](/docs/workspace-settings/integrations) konfigurierte E-Mail-Integration.
 
 ## Einstellungen
 
@@ -37,7 +37,7 @@ Mit dem Schritt _Sende E-Mail_ wird eine individuelle E-Mail an einen oder mehre
 
 ## Hinweise
 
-- Eine E-Mail-Integration muss in den Arbeitsbereich-Einstellungen eingerichtet sein.
+- Eine E-Mail-Integration muss in den Arbeitsbereich-Einstellungen unter [Integrationen](/docs/workspace-settings/integrations) eingerichtet sein (siehe auch [E-Mail-Versand](/docs/workspace-settings/mailing)).
 - Verfügbar in: Client-Automatisierung, Server-Automatisierung, Geschäftsprozess.
 
 ## Verwandte Schritte

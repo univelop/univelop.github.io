@@ -37,4 +37,4 @@ Mit dem Schritt _Speichere Datei_ wird eine Datei zu einem [Datei-Upload](/docs/
 ## Verwandte Schritte
 
 - [Lösche Datei](/docs/workflows/file-handling/delete-file) — Zum Entfernen einer Datei
-- [Datei in Cloud-Speicher hochladen](/docs/workflows/advanced/save-file-in-cloud-storage) — Zum Upload in externe Cloud-Speicher
+- [Datei in Cloud-Speicher hochladen](/docs/workflows/file-handling/save-file-in-cloud-storage) — Zum Upload in externe Cloud-Speicher

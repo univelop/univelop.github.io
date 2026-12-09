@@ -12,7 +12,7 @@ nav_order: 3
 ### <span style="color:#0b5394">**Einstellungen**</span>
 
 1. <span style="color:#0b5394">**Integration (Pflichtfeld)**</span>
-   Die E-Mail-Integration, über welche die Antwort versendet werden soll.
+   Die E-Mail-Integration, über welche die Antwort versendet werden soll. Sie wird in den Arbeitsbereich-Einstellungen unter [Integrationen](/docs/workspace-settings/integrations) eingerichtet.
 1. <span style="color:#0b5394">**E-Mail ID (Pflichtfeld)**</span>
    Die eindeutige ID der E-Mail, auf die geantwortet werden soll. Diese kann z.B. über den Baustein [Rufe E-Mails ab](get-emails.md) als Variable `id` abgerufen werden.
 1. <span style="color:#0b5394">**Inhalt (Pflichtfeld)**</span>

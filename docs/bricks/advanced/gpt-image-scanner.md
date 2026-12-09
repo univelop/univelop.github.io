@@ -16,7 +16,7 @@ Der Baustein kann nur in Arbeitsbereichen hinzugefügt werden, in denen die KI-F
 Allgemeine Einstellungen wie Sichtbarkeit und Berechtigungen werden unter [Allgemeine Baustein-Einstellungen](/docs/bricks/common-settings) beschrieben.
 
 1. <span style="color:#0b5394">**Integration**</span>  
-   Wähle hier unter _API-Anbindung_ eine **OpenAI-Integration** aus, die du in den Arbeitsbereich-Einstellungen unter _Integrationen_ erstellen und konfigurieren kannst. Auswählbar sind nur erfolgreich getestete OpenAI-Integrationen, sowohl eigene als auch die von Univelop verwaltete Integration („Univelop OpenAI“). Über die Integration wird festgelegt, welches KI-Modell das Bild auswertet.  
+   Wähle hier unter _API-Anbindung_ eine **OpenAI-Integration** aus, die du in den Arbeitsbereich-Einstellungen unter [Integrationen](/docs/workspace-settings/integrations) erstellen und konfigurieren kannst. Auswählbar sind nur erfolgreich getestete OpenAI-Integrationen, sowohl eigene als auch die von Univelop verwaltete Integration („Univelop OpenAI“). Über die Integration wird festgelegt, welches KI-Modell das Bild auswertet.  
    Ist keine Integration ausgewählt, zeigt der Baustein im Datensatz nur den Hinweis „Bitte setze alle Einstellungen.“ an.
 2. <span style="color:#0b5394">**Bestehende Datei überschreiben**</span>  
    Ist der Schalter aktiv, ersetzt ein neu hochgeladenes Bild das vorhandene Bild. Standardmäßig deaktiviert.

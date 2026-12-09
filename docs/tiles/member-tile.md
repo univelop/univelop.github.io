@@ -16,7 +16,7 @@ Die _Mitglieder_-Komponente ist eine spezielle Liste zur Verwaltung der Mitglied
 
 ## Erweiterung
 
-Im [Designmodus](/docs/designmode/record) kann die Mitglieder-Komponente um beliebige Bausteine erweitert werden, z. B.:
+Im [Komponenten-Designmodus](/docs/designmode/component) kann die Mitglieder-Komponente um beliebige Bausteine erweitert werden, z. B.:
 
 - Telefonnummer oder Adresse
 - Zugewiesenes Projekt oder Abteilung

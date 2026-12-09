@@ -16,7 +16,7 @@ Geteilte Listen sind auf dem Homescreen am Teilen-Symbol in der Kachel zu erkenn
 
 Die Freigabe wird im Besitzer-Arbeitsbereich eingerichtet und erfordert Admin-Rechte.
 
-1. Öffne die Liste im [Designmodus](/docs/designmode/record) und wechsle in die Erweiterten Einstellungen.
+1. Öffne die Liste im [Komponenten-Designmodus](/docs/designmode/component) und wechsle in den Tab [Erweitert](/docs/designmode/component/advanced).
 2. Aktiviere den Schalter Liste freigeben und bestätige mit dem Namen der Liste.
 3. Klicke unter dem Schalter auf Arbeitsbereich hinzufügen und gib die ID des Ziel-Arbeitsbereichs ein.
 4. Wiederhole Schritt 3 für alle weiteren Arbeitsbereiche.

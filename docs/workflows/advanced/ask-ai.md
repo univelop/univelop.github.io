@@ -11,7 +11,7 @@ Mit dem Schritt _Frag ChatGPT_ wird ein Prompt an eine KI (OpenAI) gesendet. Die
 
 ## Einstellungen
 
-1. **Integration** — Eine **OpenAI-Integration** aus den Arbeitsbereich-Einstellungen.
+1. **Integration** — Eine **OpenAI-Integration** aus den Arbeitsbereich-Einstellungen unter [Integrationen](/docs/workspace-settings/integrations) (siehe auch [ChatGPT](/docs/workspace-settings/chatgpt)).
 2. **Prompt** — Der Text, der an die KI gesendet wird. Kann als Formel angegeben werden, um den Prompt dynamisch zu gestalten.
 3. **Antwortformat** — Das erwartete Format der Antwort: **Freitext** oder **JSON**.
 4. **Antwort-Schema** — _Nur bei JSON._ Ein [JSON-Schema](https://json-schema.org/overview/what-is-jsonschema), das die Struktur der Antwort definiert.

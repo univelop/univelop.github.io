@@ -13,7 +13,7 @@ Mit dem Schritt _Datei in Cloud-Speicher hochladen_ wird eine Datei in einen ext
 
 ## Einstellungen
 
-1. **Integration** — Eine Cloud-Speicher-Integration aus den Arbeitsbereich-Einstellungen.
+1. **Integration** — Eine Cloud-Speicher-Integration aus den Arbeitsbereich-Einstellungen unter [Integrationen](/docs/workspace-settings/integrations).
 2. **Datei** — Eine Variable oder Formel, die eine einzelne Univelop-Datei liefert (z. B. aus einem [Datei-Upload](/docs/bricks/input/file-picker)-, [Bild-Upload](/docs/bricks/input/image-picker)- oder [Speichere Datei](/docs/workflows/file-handling/save-file)-Schritt).
 3. **Dateiname überschreiben oder ändern** — _Optional._ Ersetzt den ursprünglichen Dateinamen durch einen neuen. Kann dynamisch gestaltet werden.
 4. **Pfad** — Der Pfad zum Zielordner im Cloud-Speicher. Muss auf einen Ordner zeigen (nicht auf eine Datei). Kann dynamisch gestaltet werden.

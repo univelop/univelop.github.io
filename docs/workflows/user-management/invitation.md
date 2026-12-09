@@ -31,5 +31,5 @@ Mit dem Schritt _Erstelle Einladungslink_ wird ein Einladungslink generiert, üb
 
 ## Hinweise
 
-- Der generierte Link kann z. B. per [Sende E-Mail](/docs/workflows/advanced/send-email) an den Benutzer versendet werden.
+- Der generierte Link kann z. B. per [Sende E-Mail](/docs/workflows/emails/send-email) an den Benutzer versendet werden.
 - Verfügbar in: Client-Automatisierung, Server-Automatisierung, Geschäftsprozess.
