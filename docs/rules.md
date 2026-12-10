@@ -4,37 +4,54 @@ nav_order: 13
 layout: title
 ---
 
-Regeln ermöglichen ereignis­basierte Automatisierungen. Von einfachen Hinweis­meldungen bis hin zur automatisierten Feld­aktualisierung, sobald ein Datensatz spezifische Bedingungen erfüllt.
+Regeln ermöglichen ereignisbasierte Automatisierungen innerhalb einer Liste. Von einfachen Hinweismeldungen bis hin zur automatisierten Feldaktualisierung — Regeln reagieren auf bestimmte Ereignisse und führen einen Workflow aus.
 
-Eine Regel besteht dabei aus einem Trigger sowie einem Regel-Workflow. Der Trigger ist das Ereignis, bei welchem der Regel-Workflow ausgeführt werden soll. Der Regel-Workflow ist dementsprechend die Aktion, welche bei Erfüllung des Ereignisses ausgeführt werden soll.
+Eine Regel besteht aus einem **Trigger** (dem auslösenden Ereignis) und einem **Regel-Workflow** (der Aktion, die bei Eintreten des Ereignisses ausgeführt wird).
 
-## Verwaltung von Regeln
+## Verwaltung
 
-1. Den Eintrags-Designmodus der gewünschten Liste öffnen
-1. **Regeln verwalten** in der rechten Einstellungsleiste anklicken
-1. **Regel-Workflow erstellen** Button oben rechts anklicken
-1. Auf die **Trigger hinzufügen** Schaltfläche am Start des Workflows klicken
-1. In der rechten Seitenleiste die gewünschte **Trigger-Art** auswählen
-1. Workflow mit Schritten füllen
+1. Den [Komponenten-Designmodus](/docs/designmode/component) der gewünschten Liste öffnen
+2. Im Tab [Erweitert](/docs/designmode/component/advanced) auf **Regeln verwalten** klicken
+3. **Regel-Workflow erstellen** klicken
+4. Auf **Trigger hinzufügen** am Start des Workflows klicken
+5. Die gewünschte Trigger-Art auswählen
+6. Workflow mit Schritten füllen
 
 ## Unterstützte Trigger
 
-| Trigger                           | Auslösender Vorgang                                                                         | Bemerkung                                                        |
-| --------------------------------- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| **Datensatz geöffnet**            | Ein Datensatz wird in der Benutzeroberfläche geöffnet.                                      | Nur lesende Workflow-Schritte zulässig.                          |
-| **Liste geöffnet**                | Eine Liste wird in der Benutzeroberfläche geöffnet.                                         | Ebenfalls nur lesende Workflow-Schritte zulässig.                |
-| **Datensatz erfüllt Bedingungen** | Ein Datensatz wird gespeichert und erfüllt erstmals die im Trigger definierten Bedingungen. | Der Schritt **Ändere Datensatz** steht zusätzlich zur Verfügung. |
+| Trigger | Auslöser | Bemerkung |
+|---|---|---|
+| **Datensatz geöffnet** | Ein Datensatz wird in der Benutzeroberfläche geöffnet | Nur lesende Workflow-Schritte zulässig |
+| **Liste geöffnet** | Eine Liste wird in der Benutzeroberfläche geöffnet | Nur lesende Workflow-Schritte zulässig |
+| **Datensatz erfüllt Bedingungen** | Ein Datensatz wird gespeichert und erfüllt die definierten Bedingungen, die er vorher nicht erfüllt hat | Zusätzlich steht der Schritt **Ändere Datensatz** zur Verfügung |
+
+### Datensatz erfüllt Bedingungen
+
+Der Trigger hat zwei Gruppen von Einstellungen:
+
+1. **Filter** — Legt fest, für welche Datensätze der Trigger überhaupt gilt. Der Filter wird nur gegen den gespeicherten Zustand geprüft.
+2. **Bedingungen** — Legen fest, wann der Trigger auslöst. Es muss mindestens eine Bedingung gesetzt sein, sonst wird der Trigger nicht ausgeführt.
+
+Bei jedem Speichern wird verglichen, ob die Bedingungen **vor** der Änderung erfüllt waren und ob sie **jetzt** erfüllt sind. Ausgelöst wird nur beim Übergang von „nicht erfüllt“ zu „erfüllt“:
+
+- Ein neuer Datensatz löst den Trigger aus, wenn er die Bedingungen schon beim ersten Speichern erfüllt — auch wenn das nur durch Standardwerte der Fall ist.
+- Solange die Bedingungen erfüllt bleiben, lösen weitere Änderungen den Trigger nicht erneut aus, auch nicht Änderungen an anderen Bausteinen.
+- Verlässt der Datensatz die Bedingungen und erfüllt sie später wieder (z. B. Status _Abgeschlossen_ → _Offen_ → _Abgeschlossen_), wird die Regel erneut ausgeführt.
+- Bei mehreren Bedingungen zählt nur die Gesamtbedingung. Welcher Baustein sich geändert hat, spielt keine Rolle.
+- Änderungen über Workflows (z. B. [Ändere einen Datensatz](/docs/workflows/record-editing/modify-record)), Importe und die API werden genauso behandelt wie Änderungen in der App.
 
 {: .hint }
-Ein Trigger vom Typ _Datensatz erfüllt Bedingungen_ wird **nur beim erstmaligen Erreichen** der Bedingungen ausgelöst. Ändert sich danach ein anderer Baustein, wird der Trigger nicht erneut ausgelöst.
+Datensätze, die die Bedingungen beim Anlegen oder Ändern der Regel bereits erfüllen, lösen den Trigger nicht nachträglich aus. Sie lösen erst aus, wenn sie die Bedingungen einmal verlassen und danach wieder erfüllen.
 
 ## Rahmenbedingungen
 
--   Regel-Workflows sind im Umfang der verfügbaren Workflow-Schritte reduziert, verursachen jedoch **keinen Credit-Verbrauch**.
--   Lesende Trigger (**Datensatz geöffnet**, **Liste geöffnet**) erlauben lediglich nicht-schreibende Workflow-Schritte. Datensatzänderungen sind nicht möglich.
--   Über den Schritt **Starte Workflow** kann aus jedem Trigger heraus ein normaler Workflow gestartet werden, in welchem dann wie gewohnt alle Workflow-Schritte zur Verfügung stehen.
+- Regel-Workflows verursachen **keinen Credit-Verbrauch**
+- Lesende Trigger erlauben nur nicht-schreibende Workflow-Schritte
+- Bei geteilten Listen können keine Regeln verwaltet werden. Eine Liste mit Regeln kann nicht freigegeben werden.
+- Ein Regel-Workflow kann weitere Regeln auslösen. Nach 5 aufeinanderfolgenden Ausführungen wird abgebrochen und die Meldung „Der Regel-Workflow wurde zu oft hintereinander ausgeführt.“ angezeigt.
+- Über den Schritt [Starte Workflow](/docs/workflows/structure/start-workflow) kann aus einem Regel-Workflow heraus ein normaler Workflow gestartet werden, in dem alle Schritte verfügbar sind
 
-## Anwendungsszenarien
+## Beispiele
 
--   Zeige eine Warnung, wenn ein Mitarbeiter einen Auftrag öffnet der älter als 2 Jahre ist. (Trigger **Datensatz geöffnet**, "Laufe weiter, wenn" Workflow-Schritt mit Bedingung **params.record.datum <= subtractYears(now(),2)**, "Zeige Nachricht" Workflow-Schritt, welcher Warnung zeigt)
--   Setze ein Datum, wenn der Eintrag den Status "Abgeschlossen" erreicht. (Trigger **Datensatz erfüllt Bedingungen** mit Bedingung Status = Abgeschlossen, "Ändere Datensatz" Workflow-Schritt welcher Datum auf **now()** setzt.)
+- **Warnung bei altem Auftrag:** Trigger "Datensatz geöffnet" → Laufe weiter, wenn `params.record.datum <= subtractYears(now(),2)` → Zeige Nachricht mit Warnung
+- **Datum bei Abschluss setzen:** Trigger "Datensatz erfüllt Bedingungen" mit Status = Abgeschlossen → Ändere Datensatz: Datum auf `now()` setzen
